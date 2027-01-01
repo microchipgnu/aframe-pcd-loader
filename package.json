@@ -83,7 +83,7 @@
     "superagent": "^3.8.2",
     "webpack": "^4.29.5",
     "webpack-cli": "*",
-    "webpack-dev-server": "^3.2.0",
+    "webpack-dev-server": "^6.5.0",
     "webpack-sources": "1.0.1"
   },
   "semistandard": {
